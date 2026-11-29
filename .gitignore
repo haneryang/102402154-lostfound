@@ -1,0 +1,7 @@
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+*.log
+
+# 第三方依赖（本期无构建依赖，预留）
+node_modules/
